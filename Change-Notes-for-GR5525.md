@@ -1,6 +1,4 @@
 
-***
-
 ## [v1.0.2](https://github.com/goodix-ble/GR5525.SDK/releases/tag/v1.0.2)
 
 > GR5525 Official SDK v1.0.2, Released By Goodix
