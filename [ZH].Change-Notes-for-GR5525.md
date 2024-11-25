@@ -16,6 +16,17 @@
 * 解决函数符号表引用异常导致的hardfault问题
 * 升级IAR IDE环境, IAR开发环境要求IDE 版本不低于 9.40.1
 
+### [v1.0.2_patch_1](https://github.com/goodix-ble/GR5525.SDK/releases/tag/v1.0.2_patch_1)
+
+- change(s) based on v1.0.2:
+
+|   NO.   |  Desc    |  Attr    |  Ref    |
+| ---- | ---- | ---- | ---- |
+|   1   |   DFU场景下app跳转到bootloader后, 不能正常升级   |   Bug   |  https://github.com/goodix-ble/GR5525.SDK/issues/7 |
+|   2   |   基于GR5525 SK 更新QSPI0 Flash 的IO配置   |   Bug   |  https://github.com/goodix-ble/GR5525.SDK/issues/8   |
+|   3   |   解决加密验签模式下DFU升级异常问题  |   Bug   |   https://github.com/goodix-ble/GR5525.SDK/issues/9   |
+|   4   |   优化SRAM Retention休眠电压策略,避免SRAM休眠恢复后数据异常   |   Bug   | https://github.com/goodix-ble/GR5525.SDK/issues/10   |
+
 
 ***
 
