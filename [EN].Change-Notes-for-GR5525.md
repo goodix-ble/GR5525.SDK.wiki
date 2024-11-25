@@ -15,6 +15,16 @@
 * Optimize SDK download algorithm timeout exception issue during download
 * Upgrade IAR IDE environment, IAR development environment requires IDE version not less than 9.40.1
 ﻿
+### [v1.0.2_patch_1](https://github.com/goodix-ble/GR5525.SDK/releases/tag/v1.0.2_patch_1)
+
+- change(s) based on v1.0.2:
+
+|   NO.   |  Desc    |  Attr    |  Ref    |
+| ---- | ---- | ---- | ---- |
+|   1   |   in DFU scene, when app firewarm jumps to bootloader, cannot enter upgrade state   |   Bug   |  https://github.com/goodix-ble/GR5525.SDK/issues/7 |
+|   2   |  The project app_qspi fails to access flash with GR5525 SK   |   Bug   |  https://github.com/goodix-ble/GR5525.SDK/issues/8   |
+|   3   |   DFU Update fail when Enable Encryption and signature verification mode  |   Bug   |   https://github.com/goodix-ble/GR5525.SDK/issues/9   |
+|   4   |   Optimize SRAM Retention policy to avoid memory error after sleeping   |   Bug   | https://github.com/goodix-ble/GR5525.SDK/issues/10   |
 
 ***
 
