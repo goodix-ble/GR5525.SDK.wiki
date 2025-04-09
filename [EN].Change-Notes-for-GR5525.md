@@ -35,8 +35,7 @@
 | ---- | ---- | ---- | ---- |
 |   1   |  Fixed DFU Master Demo can not ota DFU Slave by ble   |   Bug   |  https://github.com/goodix-ble/GR5525.SDK/issues/11 |
 |   2   |  Fixed ram code can not convert to inline function    |   Bug   |  https://github.com/goodix-ble/GR5525.SDK/issues/12   |
-|   3   |  Fixed insufficient memory reported due to memory leak when using adv data update
-  |   Bug   |   https://github.com/goodix-ble/GR5525.SDK/issues/13   |
+|   3   |  Fixed insufficient memory reported due to memory leak when using adv data update  |   Bug   |   https://github.com/goodix-ble/GR5525.SDK/issues/13   |
 |   4   |  Fixed system can not goto sleep after init timer and dual timer driver   |   Bug   | https://github.com/goodix-ble/GR5525.SDK/issues/14   |
 |   5   |  Add ble_sec_ltk_set API   |   Feat   | https://github.com/goodix-ble/GR5525.SDK/issues/15   |
 |   6   |  Fixed 2.18G Stray issue in sleep state   |   Bug   | https://github.com/goodix-ble/GR5525.SDK/issues/16   |
