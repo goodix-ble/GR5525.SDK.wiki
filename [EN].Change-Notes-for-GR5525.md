@@ -26,6 +26,23 @@
 |   3   |   DFU Update fail when Enable Encryption and signature verification mode  |   Bug   |   https://github.com/goodix-ble/GR5525.SDK/issues/9   |
 |   4   |   Optimize SRAM Retention policy to avoid memory error after sleeping   |   Bug   | https://github.com/goodix-ble/GR5525.SDK/issues/10   |
 
+
+### [v1.0.2_patch_2](https://github.com/goodix-ble/GR5525.SDK/releases/tag/v1.0.2_patch_2)
+
+- change(s) based on v1.0.2:
+
+|   NO.   |  Desc    |  Attr    |  Ref    |
+| ---- | ---- | ---- | ---- |
+|   1   |  Fixed DFU Master Demo can not ota DFU Slave by ble   |   Bug   |  https://github.com/goodix-ble/GR5525.SDK/issues/11 |
+|   2   |  Fixed ram code can not convert to inline function    |   Bug   |  https://github.com/goodix-ble/GR5525.SDK/issues/12   |
+|   3   |  Fixed insufficient memory reported due to memory leak when using adv data update
+  |   Bug   |   https://github.com/goodix-ble/GR5525.SDK/issues/13   |
+|   4   |  Fixed system can not goto sleep after init timer and dual timer driver   |   Bug   | https://github.com/goodix-ble/GR5525.SDK/issues/14   |
+|   5   |  Add ble_sec_ltk_set API   |   Feat   | https://github.com/goodix-ble/GR5525.SDK/issues/15   |
+|   6   |  Fixed 2.18G Stray issue in sleep state   |   Bug   | https://github.com/goodix-ble/GR5525.SDK/issues/16   |
+|   7   |  Fixed abnormal rx windows opening in certain SS chip causes connection failures    |   Bug   | https://github.com/goodix-ble/GR5525.SDK/issues/17   |
+|   8   |  Fixed sram data error when system wakeup in certain chip   |   Bug   | https://github.com/goodix-ble/GR5525.SDK/issues/18   |
+
 ***
 
 
