@@ -1,5 +1,5 @@
 
-## [v1.0.2]
+## v1.0.3
 > GR5525 Official SDK v1.0.2, Released By Goodix
 
 * Resolved DFU failure in multi-connection scenarios. 
